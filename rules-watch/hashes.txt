@@ -1,3 +1,3 @@
-https://www.gov.uk/capital-gains-tax/rates fe9c194dcd4d644f1ad2b388e02cfb107c8a3817878121e3671487c133acd869
-https://www.gov.uk/capital-gains-tax/allowances 1a09d6389e21096518eb3fd7f4b4f2ea391cf93d46ff593fe18d872b3626c88c
-https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual 595df83e75751558114fc417e2c7e0e16725a98b162ad74092d149607d406316
+https://www.gov.uk/capital-gains-tax/rates 9b21be8a8fdd763fe38f89430ff8020a2270297b835e25a9eeb561598f4ea601
+https://www.gov.uk/capital-gains-tax/allowances 261a5957d726ed44fab5fd1e8c73325caf2aa162cf46a89858a7f6a63c191c4d
+https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual 16dfe9387bec068010d3cb07ebed1fc80e20d4df5016f961a2e7e9c937e3b153
